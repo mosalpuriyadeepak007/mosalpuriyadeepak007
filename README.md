@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=32&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Deepak+%F0%9F%91%8B;Full+Stack+Developer;MERN+Stack+Enthusiast;BCA+Graduate+(2026)" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:8B5CF6,100:06B6D4&height=220&section=header&text=Mosalpuriya%20Deepak&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack%20Enthusiast&descAlignY=58&descSize=20" alt="header banner"/>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+scalable+full-stack+apps+%F0%9F%9A%80;React+%2B+Node.js+%2B+MongoDB;Turning+ideas+into+clean+code+%F0%9F%92%BB" alt="Typing SVG" />
+
+<br/><br/>
 
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
@@ -12,45 +14,60 @@
 
 <br/><br/>
 
-📍 Ahmedabad, Gujarat, India &nbsp;|&nbsp; 🎓 BCA (IT), Silver Oak University — 2023–2026
+🎓 **BCA (IT)** · Silver Oak University · 2023 – 2026
 
 <a href="https://www.linkedin.com/in/mosalpuriya-deepak-07626230a">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:mosalpuriya.deepak.007@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="tel:+918141518030">
-  <img src="https://img.shields.io/badge/Call-+91_8141518030-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
+<a href="https://github.com/mosalpuriyadeepak007">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
 <br/>
 
-## 👨‍💻 About Me
-
-```javascript
-const deepak = {
-  location: "Hirawadi, Ahmedabad, India",
-  education: "BCA (IT) @ Silver Oak University — 2023 to 2026",
-  role: "Full Stack Developer",
-  stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
-  currentFocus: "Building scalable full-stack web applications",
-  funFact: "I play chess ♟️ for strategic thinking",
-  languages: ["Hindi", "English", "Gujarati"],
-};
-```
-
-I'm a **BCA (IT) graduate** seeking to grow as a full-stack developer, with hands-on experience building **responsive, production-style web applications** — from pixel-perfect UI clones to full REST APIs with authentication and dashboards.
-
-- 🔭 Currently building projects across the **MERN stack**
-- 🌱 Learning advanced **animation libraries** (GSAP, Framer Motion) and **Python**
-- 💬 Ask me about **React, Node.js, Express.js, REST APIs, JWT auth**
-- ♟️ Interests: Chess, exploring new technologies
-- 🏆 Certification: **Blind Coding** — in-college competitive programming event
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
 
 <br/>
+
+## 👨‍💻 About Me
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+I'm a **BCA (IT) graduate** stepping into full-stack development, with hands-on experience building **responsive, production-style web applications** — from pixel-perfect UI clones to full REST APIs with authentication and dashboards.
+
+🔭 Currently building projects across the **MERN stack**
+🌱 Leveling up in **GSAP, Framer Motion** and **Python**
+💬 Ask me about **React · Node.js · Express.js · REST APIs · JWT Auth**
+🏆 Certified in **Blind Coding** — in-college competitive programming event
+♟️ When I'm not coding, I'm probably playing chess
+
+</td>
+<td width="40%" valign="top">
+
+| | |
+|---|---|
+| 🎓 **Education** | BCA (IT), Silver Oak University |
+| 📅 **Duration** | 2023 – 2026 |
+| 💼 **Role** | Full Stack Developer |
+| 🗣️ **Languages** | Hindi · English · Gujarati |
+| ⚡ **Focus** | MERN Stack Development |
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="5px">
 
 ## 💼 Experience
 
@@ -67,6 +84,8 @@ I'm a **BCA (IT) graduate** seeking to grow as a full-stack developer, with hand
 </table>
 
 <br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="5px">
 
 ## 🚀 Featured Projects
 
@@ -111,6 +130,8 @@ Animation-rich developer portfolio with a dark, glassmorphism-inspired UI — sc
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="5px">
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -140,6 +161,8 @@ Animation-rich developer portfolio with a dark, glassmorphism-inspired UI — sc
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="5px">
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -161,11 +184,15 @@ Animation-rich developer portfolio with a dark, glassmorphism-inspired UI — sc
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="5px">
+
 ## 🤝 Let's Connect
 
 <div align="center">
 
 I'm open to opportunities in **Full Stack Development · MERN Stack Development · React Development · Node.js Development · Software Development Internships · Junior Developer Roles**
+
+<br/><br/>
 
 <a href="https://github.com/mosalpuriyadeepak007">
   <img src="https://img.shields.io/badge/GitHub-mosalpuriyadeepak007-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -184,3 +211,7 @@ I'm open to opportunities in **Full Stack Development · MERN Stack Development 
 <img src="https://komarev.com/ghpvc/?username=mosalpuriyadeepak007&label=Profile+Views&color=3B82F6&style=flat-square" alt="Profile Views" />
 
 </div>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:8B5CF6,100:3B82F6&height=120&section=footer" alt="footer wave"/>
